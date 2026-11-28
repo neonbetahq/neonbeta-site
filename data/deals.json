@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:05:02+00:00",
+ "updated": "2026-11-28T19:30:55+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -861,6 +861,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/707350/capsule_231x87.jpg?t=1671433131"
   },
   {
+   "id": "cNCrfmNaFZWH8WbWnKIbb%2FZGT7usYEG8LpUQm8JAUKE%3D",
+   "title": "Real Farm  Gold Edition",
+   "store": "Fanatical",
+   "price": 19.59,
+   "regular": 19.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2021-06-24",
+   "url": "https://www.cheapshark.com/redirect?dealID=cNCrfmNaFZWH8WbWnKIbb%2FZGT7usYEG8LpUQm8JAUKE%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1321220/capsule_231x87.jpg?t=1751544247"
+  },
+  {
    "id": "D4PMl1iBuUxTMhBF%2FUlQZwLWDhLtho6tTOt3Ww6wwC8%3D",
    "title": "ENSLAVED: Odyssey to the West Premium Edition",
    "store": "Fanatical",
@@ -898,6 +911,19 @@
    "release": "2021-06-16",
    "url": "https://www.cheapshark.com/redirect?dealID=Zb0NRQ5amdSu6uyEKtX0Rp9C9m6nzM%2Br0xKEdWrymwU%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502710/capsule_231x87.jpg?t=1775184848"
+  },
+  {
+   "id": "u%2FidopVbFok%2FLb9WqOKuKGBWOf1266O2C9HE4E8JpSw%3D",
+   "title": "Hourglass",
+   "store": "Fanatical",
+   "price": 19.59,
+   "regular": 19.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2021-10-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=u%2FidopVbFok%2FLb9WqOKuKGBWOf1266O2C9HE4E8JpSw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1212410/capsule_231x87.jpg?t=1726819312"
   },
   {
    "id": "4cOaYoSogLMQxJCabT5USN01my2mrWp9AAMDJgRTJjI%3D",
@@ -939,43 +965,17 @@
    "thumb": "https://images.gog-statics.com/676a646aacdbbb862d2c15f225ea4390c02a4691c9027572a5d7389f84e84df2_product_tile_117h.webp"
   },
   {
-   "id": "PzvXOxTkzML9%2Be1MiQWvW1wDD43gaRWF1FCfRFBfX9E%3D",
-   "title": "Mad Games Tycoon",
+   "id": "QeU7G5z9dGU%2Frjd9RhMvF77UXHjDijYvpWwfUHa%2FGEw%3D",
+   "title": "Adam's Venture: Origins",
    "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
+   "price": 17.63,
+   "regular": 17.99,
    "savings": 2,
    "hl": false,
    "low": null,
-   "release": "2014-11-25",
-   "url": "https://www.cheapshark.com/redirect?dealID=PzvXOxTkzML9%2Be1MiQWvW1wDD43gaRWF1FCfRFBfX9E%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/341000/capsule_231x87.jpg?t=1740737867"
-  },
-  {
-   "id": "B6Ci%2BPOAVHrclzI9Q26%2FXHkC1S07T2OBhmxOC6RV4ws%3D",
-   "title": "Obscuritas",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": "2016-03-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=B6Ci%2BPOAVHrclzI9Q26%2FXHkC1S07T2OBhmxOC6RV4ws%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/441680/capsule_231x87.jpg?t=1667177107"
-  },
-  {
-   "id": "K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
-   "title": "Fenix Rage",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": "2014-09-24",
-   "url": "https://www.cheapshark.com/redirect?dealID=K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294460/capsule_231x87.jpg?t=1666992844"
+   "release": "2016-04-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=QeU7G5z9dGU%2Frjd9RhMvF77UXHjDijYvpWwfUHa%2FGEw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400360/capsule_231x87.jpg?t=1751535103"
   },
   {
    "id": "MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
@@ -1241,6 +1241,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752830/capsule_231x87.jpg?t=1741907588"
   },
   {
+   "id": "Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
+   "title": "Cairn and Carat",
+   "store": "Steam",
+   "price": 3.99,
+   "regular": 4.99,
+   "savings": 20,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353330/206a6d14933dbea23ef52ed3d506fe4232353c8b/capsule_231x87.jpg?t=1795365570"
+  },
+  {
    "id": "IVdOtxwUCqafCNsQQjvUlz75FvNfXvWXkJs6rEhz5tc%3D",
    "title": "Legends of Persia",
    "store": "Green Man Gaming",
@@ -1267,6 +1280,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301220/capsule_231x87.jpg?t=1781884626"
   },
   {
+   "id": "%2FaAtc7DBKwQDpW2cX5dTDFqJdV%2BWKFFGuVdloNWotvY%3D",
+   "title": "Legends of Persia",
+   "store": "Fanatical",
+   "price": 19.19,
+   "regular": 19.99,
+   "savings": 4,
+   "hl": false,
+   "low": null,
+   "release": "2014-06-03",
+   "url": "https://www.cheapshark.com/redirect?dealID=%2FaAtc7DBKwQDpW2cX5dTDFqJdV%2BWKFFGuVdloNWotvY%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301220/capsule_231x87.jpg?t=1781884626"
+  },
+  {
    "id": "wjsmZEFws2p2K471oBQ2GW7goczxG%2Bxs1J268z9DPLQ%3D",
    "title": "Prison Tycoon Alcatraz",
    "store": "Steam",
@@ -1278,32 +1304,6 @@
    "release": "2010-09-10",
    "url": "https://www.cheapshark.com/redirect?dealID=wjsmZEFws2p2K471oBQ2GW7goczxG%2Bxs1J268z9DPLQ%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/354820/capsule_231x87.jpg?t=1591335290"
-  },
-  {
-   "id": "ofC7jCnsGWAwZDo2BJ6Lm%2FF6%2BcXPry3Zrlmqhm1AnE8%3D",
-   "title": "Lost in Tropics",
-   "store": "Steam",
-   "price": 1.42,
-   "regular": 10.99,
-   "savings": 87,
-   "hl": false,
-   "low": null,
-   "release": "2024-05-22",
-   "url": "https://www.cheapshark.com/redirect?dealID=ofC7jCnsGWAwZDo2BJ6Lm%2FF6%2BcXPry3Zrlmqhm1AnE8%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082410/capsule_231x87.jpg?t=1724958244"
-  },
-  {
-   "id": "nf3jQqQ4lCfGTVK%2F2jdfnS6BPfGA25AVf4b2t0%2FvY5k%3D",
-   "title": "Construction Simulator 4 - Pocket Edition",
-   "store": "Steam",
-   "price": 4.49,
-   "regular": 14.99,
-   "savings": 70,
-   "hl": false,
-   "low": null,
-   "release": "2025-11-13",
-   "url": "https://www.cheapshark.com/redirect?dealID=nf3jQqQ4lCfGTVK%2F2jdfnS6BPfGA25AVf4b2t0%2FvY5k%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080810/e248169fbda366de71a1e2d3feb5e4ac4d7522a2/capsule_231x87.jpg?t=1770737518"
   }
  ]
 }

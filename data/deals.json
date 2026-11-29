@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:23:57+00:00",
+ "updated": "2026-11-29T14:59:03+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1228,19 +1228,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273030/capsule_231x87.jpg?t=1447360077"
   },
   {
-   "id": "5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
-   "title": "Hidden Flowers",
-   "store": "Steam",
-   "price": 9.99,
-   "regular": 199.99,
-   "savings": 95,
-   "hl": false,
-   "low": null,
-   "release": "2021-09-23",
-   "url": "https://www.cheapshark.com/redirect?dealID=5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752830/capsule_231x87.jpg?t=1741907588"
-  },
-  {
    "id": "Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
    "title": "Cairn and Carat",
    "store": "Steam",
@@ -1252,6 +1239,19 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353330/206a6d14933dbea23ef52ed3d506fe4232353c8b/capsule_231x87.jpg?t=1795365570"
+  },
+  {
+   "id": "5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
+   "title": "Hidden Flowers",
+   "store": "Steam",
+   "price": 9.99,
+   "regular": 199.99,
+   "savings": 95,
+   "hl": false,
+   "low": null,
+   "release": "2021-09-23",
+   "url": "https://www.cheapshark.com/redirect?dealID=5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752830/capsule_231x87.jpg?t=1741907588"
   },
   {
    "id": "IVdOtxwUCqafCNsQQjvUlz75FvNfXvWXkJs6rEhz5tc%3D",

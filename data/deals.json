@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:59:03+00:00",
+ "updated": "2026-11-29T23:40:36+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1228,19 +1228,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273030/capsule_231x87.jpg?t=1447360077"
   },
   {
-   "id": "Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
-   "title": "Cairn and Carat",
-   "store": "Steam",
-   "price": 3.99,
-   "regular": 4.99,
-   "savings": 20,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=Ny0muujmDQF3Krl%2FuWEeuoGmxP%2FI3xHJk%2BBazUdlNKk%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5353330/206a6d14933dbea23ef52ed3d506fe4232353c8b/capsule_231x87.jpg?t=1795365570"
-  },
-  {
    "id": "5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
    "title": "Hidden Flowers",
    "store": "Steam",
@@ -1304,6 +1291,19 @@
    "release": "2010-09-10",
    "url": "https://www.cheapshark.com/redirect?dealID=wjsmZEFws2p2K471oBQ2GW7goczxG%2Bxs1J268z9DPLQ%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/354820/capsule_231x87.jpg?t=1591335290"
+  },
+  {
+   "id": "ofC7jCnsGWAwZDo2BJ6Lm%2FF6%2BcXPry3Zrlmqhm1AnE8%3D",
+   "title": "Lost in Tropics",
+   "store": "Steam",
+   "price": 1.42,
+   "regular": 10.99,
+   "savings": 87,
+   "hl": false,
+   "low": null,
+   "release": "2024-05-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=ofC7jCnsGWAwZDo2BJ6Lm%2FF6%2BcXPry3Zrlmqhm1AnE8%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1082410/capsule_231x87.jpg?t=1724958244"
   }
  ]
 }

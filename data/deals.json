@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:18:42+00:00",
+ "updated": "2026-12-04T12:47:17+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1059,19 +1059,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1563130/capsule_231x87.jpg?t=1725014617"
   },
   {
-   "id": "iJ5XpmOY7eAFYjqlnmE7s3AYCk8pWg56apCLwAmt51k%3D",
-   "title": "Overlord: Fellowship of Evil",
-   "store": "Steam",
-   "price": 3.99,
-   "regular": 9.99,
-   "savings": 60,
-   "hl": false,
-   "low": null,
-   "release": "2015-10-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=iJ5XpmOY7eAFYjqlnmE7s3AYCk8pWg56apCLwAmt51k%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/306670/capsule_231x87.jpg?t=1625582601"
-  },
-  {
    "id": "gF7ne%2FniVI%2FSyv4wKABZVMr0oUI9KKc0e4bWx32KBkM%3D",
    "title": "Colonies of The Remnant",
    "store": "Steam",
@@ -1111,17 +1098,17 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238870/f559a4f95563f3bcc1f72a0b52e9c2ebab5ba1b6/capsule_231x87.jpg?t=1793696759"
   },
   {
-   "id": "%2Bc4t%2B15qJmnMyC6dhj%2FmMbEOIWkdfZFF4ih6S1lCCv0%3D",
-   "title": "World Ship Simulator",
+   "id": "Jq987ATBc7IZS0%2Fz8mQTwMn%2F1ByDQhuK29MDdmwlbFw%3D",
+   "title": "Skyscraper Simulator",
    "store": "Steam",
-   "price": 3.99,
-   "regular": 19.99,
-   "savings": 80,
+   "price": 1.19,
+   "regular": 2.99,
+   "savings": 60,
    "hl": false,
    "low": null,
-   "release": "2015-11-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2Bc4t%2B15qJmnMyC6dhj%2FmMbEOIWkdfZFF4ih6S1lCCv0%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
+   "release": "2013-10-21",
+   "url": "https://www.cheapshark.com/redirect?dealID=Jq987ATBc7IZS0%2Fz8mQTwMn%2F1ByDQhuK29MDdmwlbFw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252910/capsule_231x87.jpg?t=1641988775"
   },
   {
    "id": "3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
@@ -1189,25 +1176,12 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246940/capsule_231x87.jpg?t=1772805684"
   },
   {
-   "id": "G3y2T7IXIhwLcU6WQZuYKzWBaR0Oq%2B3nCmffCWGfg2w%3D",
-   "title": "Pro Rugby Manager 2015",
-   "store": "Steam",
-   "price": 0.99,
-   "regular": 9.99,
-   "savings": 90,
-   "hl": false,
-   "low": null,
-   "release": "2014-09-18",
-   "url": "https://www.cheapshark.com/redirect?dealID=G3y2T7IXIhwLcU6WQZuYKzWBaR0Oq%2B3nCmffCWGfg2w%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273030/capsule_231x87.jpg?t=1447360077"
-  },
-  {
    "id": "EPpvjPL3F%2FAsaoHsVXc%2FuEIqvYClfJr50%2BwQ%2BJjvr7E%3D",
    "title": "Pro Rugby Manager 2015",
    "store": "Fanatical",
-   "price": 0.79,
+   "price": 9.19,
    "regular": 9.99,
-   "savings": 92,
+   "savings": 8,
    "hl": false,
    "low": null,
    "release": "2014-09-18",
@@ -1280,19 +1254,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/354820/capsule_231x87.jpg?t=1591335290"
   },
   {
-   "id": "nf3jQqQ4lCfGTVK%2F2jdfnS6BPfGA25AVf4b2t0%2FvY5k%3D",
-   "title": "Construction Simulator 4 - Pocket Edition",
-   "store": "Steam",
-   "price": 4.49,
-   "regular": 14.99,
-   "savings": 70,
-   "hl": false,
-   "low": null,
-   "release": "2025-11-13",
-   "url": "https://www.cheapshark.com/redirect?dealID=nf3jQqQ4lCfGTVK%2F2jdfnS6BPfGA25AVf4b2t0%2FvY5k%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080810/e248169fbda366de71a1e2d3feb5e4ac4d7522a2/capsule_231x87.jpg?t=1770737518"
-  },
-  {
    "id": "nANkFZmqbg3SNZowZHFM1TJo2lgwy602pZwrFXQ78HQ%3D",
    "title": "FEAR background",
    "store": "Steam",
@@ -1304,6 +1265,45 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=nANkFZmqbg3SNZowZHFM1TJo2lgwy602pZwrFXQ78HQ%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1673140/capsule_231x87.jpg?t=1642767973"
+  },
+  {
+   "id": "ME74nENLiuU2wEQYCO6MFaDlYUj7HnJQdBq3cGtSq%2Bw%3D",
+   "title": "Recovery Search and Rescue Simulation",
+   "store": "Fanatical",
+   "price": 4.79,
+   "regular": 4.99,
+   "savings": 4,
+   "hl": false,
+   "low": null,
+   "release": "2014-01-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=ME74nENLiuU2wEQYCO6MFaDlYUj7HnJQdBq3cGtSq%2Bw%3D",
+   "thumb": "https://sttc.gamersgate.com/images/product/recovery-search-rescue-simulation/cover-180-fc579d.jpg"
+  },
+  {
+   "id": "4jdRy2Bs8NWTTZc3ZtJYR5eIUpNy%2F1fyhXM0LIG9NPA%3D",
+   "title": "House Builder VR",
+   "store": "Steam",
+   "price": 0.99,
+   "regular": 9.99,
+   "savings": 90,
+   "hl": false,
+   "low": null,
+   "release": "2023-03-06",
+   "url": "https://www.cheapshark.com/redirect?dealID=4jdRy2Bs8NWTTZc3ZtJYR5eIUpNy%2F1fyhXM0LIG9NPA%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2052760/capsule_231x87.jpg?t=1795463163"
+  },
+  {
+   "id": "27XXjqBRdFSFHk1YS%2FqSEEYs9Qm%2Bbu%2BvyqDi1pifOiA%3D",
+   "title": "Real Estate Simulator 2",
+   "store": "Steam",
+   "price": 1.29,
+   "regular": 12.99,
+   "savings": 90,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=27XXjqBRdFSFHk1YS%2FqSEEYs9Qm%2Bbu%2BvyqDi1pifOiA%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3743420/be0c00b7a469544517138c4483ef5076405c4075/capsule_231x87.jpg?t=1777467580"
   }
  ]
 }

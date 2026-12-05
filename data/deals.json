@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:35:57+00:00",
+ "updated": "2026-12-05T15:09:02+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -832,7 +832,7 @@
    "low": 9.89,
    "release": "2022-11-14",
    "url": "https://www.cheapshark.com/redirect?dealID=O8AhmDQ23pdfZBrckByyH7z5U0FIkxc8cFy5BX%2FjU1Y%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2013360/capsule_231x87.jpg?t=1779388325"
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2013360/capsule_231x87.jpg?t=1796430900"
   },
   {
    "id": "pwQcdFqGg19rPrVehE%2BtmYe8aC7csiwEpffxu1K2GUg%3D",
@@ -1046,17 +1046,17 @@
  "new": [],
  "popular": [
   {
-   "id": "KOMGDRkJU8dGe94zXMEMgdXv6Q67omWwjJxIwV2WdPo%3D",
-   "title": "SuperPower 3",
-   "store": "Green Man Gaming",
-   "price": 7.5,
-   "regular": 29.99,
-   "savings": 75,
+   "id": "NkCzQpun16Bi2I5blC0ylvUj9TmdomjcqQgOy%2Fozg6M%3D",
+   "title": "Flatout 3: Chaos and Destruction",
+   "store": "Steam",
+   "price": 0.99,
+   "regular": 9.99,
+   "savings": 90,
    "hl": false,
    "low": null,
-   "release": "2022-10-07",
-   "url": "https://www.cheapshark.com/redirect?dealID=KOMGDRkJU8dGe94zXMEMgdXv6Q67omWwjJxIwV2WdPo%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1563130/capsule_231x87.jpg?t=1725014617"
+   "release": "2011-12-13",
+   "url": "https://www.cheapshark.com/redirect?dealID=NkCzQpun16Bi2I5blC0ylvUj9TmdomjcqQgOy%2Fozg6M%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201510/capsule_231x87.jpg?t=1750135069"
   },
   {
    "id": "gF7ne%2FniVI%2FSyv4wKABZVMr0oUI9KKc0e4bWx32KBkM%3D",
@@ -1111,19 +1111,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252910/capsule_231x87.jpg?t=1641988775"
   },
   {
-   "id": "3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
-   "title": "World Ship Simulator",
-   "store": "Green Man Gaming",
-   "price": 6.0,
-   "regular": 19.99,
-   "savings": 70,
-   "hl": false,
-   "low": null,
-   "release": "2015-11-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
-  },
-  {
    "id": "qxr8HnuXt%2B6Ixr6M1oT%2FzTlfYGYbU2PlFSlizv4kN3w%3D",
    "title": "World Ship Simulator",
    "store": "Fanatical",
@@ -1135,19 +1122,6 @@
    "release": "2015-11-17",
    "url": "https://www.cheapshark.com/redirect?dealID=qxr8HnuXt%2B6Ixr6M1oT%2FzTlfYGYbU2PlFSlizv4kN3w%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
-  },
-  {
-   "id": "S7rs3aNIvTh4cGOi4FAdgs37OK733Fh0%2B2Tr4qVG8SE%3D",
-   "title": "Art of Murder - The Secret Files",
-   "store": "Steam",
-   "price": 0.99,
-   "regular": 4.99,
-   "savings": 80,
-   "hl": false,
-   "low": null,
-   "release": "2011-02-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=S7rs3aNIvTh4cGOi4FAdgs37OK733Fh0%2B2Tr4qVG8SE%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/836860/capsule_231x87.jpg?t=1587033159"
   },
   {
    "id": "iRQlnKqHPq1MMxQKvTSVm2elex9kcah%2BawPsPgfI9wo%3D",
@@ -1304,6 +1278,32 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=27XXjqBRdFSFHk1YS%2FqSEEYs9Qm%2Bbu%2BvyqDi1pifOiA%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3743420/be0c00b7a469544517138c4483ef5076405c4075/capsule_231x87.jpg?t=1777467580"
+  },
+  {
+   "id": "l29yYOn365zrMU%2FyCOG4VC37Y%2BKUx87ovp%2Fn0SgKUmI%3D",
+   "title": "Chronicles of Mystery - Secret of the Lost Kingdom",
+   "store": "Fanatical",
+   "price": 4.64,
+   "regular": 4.99,
+   "savings": 7,
+   "hl": false,
+   "low": null,
+   "release": "2011-06-21",
+   "url": "https://www.cheapshark.com/redirect?dealID=l29yYOn365zrMU%2FyCOG4VC37Y%2BKUx87ovp%2Fn0SgKUmI%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837110/capsule_231x87.jpg?t=1587033324"
+  },
+  {
+   "id": "J4xfTV5lOxKfrugW4r5zZ2sKloJm2Aprz5iagJFbhK4%3D",
+   "title": "Edge of Memories",
+   "store": "Green Man Gaming",
+   "price": 26.14,
+   "regular": 34.99,
+   "savings": 25,
+   "hl": false,
+   "low": null,
+   "release": "2026-12-03",
+   "url": "https://www.cheapshark.com/redirect?dealID=J4xfTV5lOxKfrugW4r5zZ2sKloJm2Aprz5iagJFbhK4%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738170/e81dac398b835f9fdd7222ded0a240fa6deb768c/capsule_231x87.jpg?t=1796391621"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:47:23+00:00",
+ "updated": "2026-12-06T05:38:00+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1163,6 +1163,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273030/capsule_231x87.jpg?t=1447360077"
   },
   {
+   "id": "f1f07tR0QiWfP9%2Fg6hvuvVexm8sFIYBMpIzxux41Rio%3D",
+   "title": "Parking Tycoon 2: Business Simulator",
+   "store": "Steam",
+   "price": 1.22,
+   "regular": 25.98,
+   "savings": 95,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=f1f07tR0QiWfP9%2Fg6hvuvVexm8sFIYBMpIzxux41Rio%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3743410/b8fdc7f07d8aba2b5dc1d77afbe88653eaf337a8/capsule_231x87.jpg?t=1774623609"
+  },
+  {
    "id": "5QQDF2Rb6ZcCJGEJyvAYR%2BYOuwV7LZ5X%2FhYluborUDs%3D",
    "title": "Hidden Flowers",
    "store": "Steam",
@@ -1290,19 +1303,6 @@
    "low": null,
    "release": "2026-12-03",
    "url": "https://www.cheapshark.com/redirect?dealID=zov19qjHz%2FmJBgjjgNFI3DVM3FYWHyQ5%2BAXw2eCnakI%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738170/e81dac398b835f9fdd7222ded0a240fa6deb768c/capsule_231x87.jpg?t=1796391621"
-  },
-  {
-   "id": "AI2cxo9w2v681mfHraIZaVQcIdeQ4bjMb70QhDqO7Jc%3D",
-   "title": "Edge of Memories",
-   "store": "Steam",
-   "price": 31.49,
-   "regular": 34.99,
-   "savings": 10,
-   "hl": false,
-   "low": null,
-   "release": "2026-12-03",
-   "url": "https://www.cheapshark.com/redirect?dealID=AI2cxo9w2v681mfHraIZaVQcIdeQ4bjMb70QhDqO7Jc%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2738170/e81dac398b835f9fdd7222ded0a240fa6deb768c/capsule_231x87.jpg?t=1796391621"
   }
  ]

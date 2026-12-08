@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:45:37+00:00",
+ "updated": "2026-12-08T09:39:56+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -27,6 +27,71 @@
    "release": "2025-03-12",
    "url": "https://www.cheapshark.com/redirect?dealID=IYFIxPCY9v9vA9s0rfADXfAXV1clw6rHNxMyoFrY4Cw%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3525880/8520680d63e0a67c4ab6997a7588235712c4fe71/capsule_231x87.jpg?t=1741826676"
+  },
+  {
+   "id": "tBA3TpAO6qJgOP1Kk8x5MkKquQAfzhzLHOX8dMchbEU%3D",
+   "title": "Extraordinary Ball",
+   "store": "Steam",
+   "price": 0.49,
+   "regular": 0.99,
+   "savings": 51,
+   "hl": false,
+   "low": null,
+   "release": "2025-05-14",
+   "url": "https://www.cheapshark.com/redirect?dealID=tBA3TpAO6qJgOP1Kk8x5MkKquQAfzhzLHOX8dMchbEU%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3703970/052fd67f11be0339ba3e4d6dccb227fd2db44d7e/capsule_231x87.jpg?t=1747289746"
+  },
+  {
+   "id": "OLALEpEP1K%2BohVeMF2i2CfFaHyPj7nqwnb%2B89ULWhpc%3D",
+   "title": "Eldritch Bulwark",
+   "store": "Steam",
+   "price": 0.49,
+   "regular": 0.99,
+   "savings": 51,
+   "hl": false,
+   "low": null,
+   "release": "2025-06-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=OLALEpEP1K%2BohVeMF2i2CfFaHyPj7nqwnb%2B89ULWhpc%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3759410/0e22ac9dcdb880fce613684b7152fd9e588f41e4/capsule_231x87.jpg?t=1749484482"
+  },
+  {
+   "id": "H9ZqUSZd1Fq03BYNIxCnPZLxOY6BRgvTjS1%2B3a8Dml0%3D",
+   "title": "Blast Radius",
+   "store": "Steam",
+   "price": 0.49,
+   "regular": 0.99,
+   "savings": 51,
+   "hl": false,
+   "low": null,
+   "release": "2025-07-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=H9ZqUSZd1Fq03BYNIxCnPZLxOY6BRgvTjS1%2B3a8Dml0%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3854520/7af4dbdd8f8ce53fc07b84286abbefddf13374b8/capsule_231x87.jpg?t=1754555509"
+  },
+  {
+   "id": "yfFw10sVQugkyX2bOZSANzOT5iqGbXG2W6Olu5SQQks%3D",
+   "title": "Citadel Siege",
+   "store": "Steam",
+   "price": 0.49,
+   "regular": 0.99,
+   "savings": 51,
+   "hl": false,
+   "low": null,
+   "release": "2025-07-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=yfFw10sVQugkyX2bOZSANzOT5iqGbXG2W6Olu5SQQks%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3854200/4d29466ecbb7a6780b215d0e155d1bbf0b13d281/capsule_231x87.jpg?t=1754555505"
+  },
+  {
+   "id": "VVeE2vs%2B2MAFcdnJA8OCDDGXkAg81O6GsElkiuR15C0%3D",
+   "title": "Wheelborne",
+   "store": "Steam",
+   "price": 0.49,
+   "regular": 0.99,
+   "savings": 51,
+   "hl": false,
+   "low": null,
+   "release": "2025-07-30",
+   "url": "https://www.cheapshark.com/redirect?dealID=VVeE2vs%2B2MAFcdnJA8OCDDGXkAg81O6GsElkiuR15C0%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3862760/1d21e627c1f9da899c37e33d750d4e00a55d0e18/capsule_231x87.jpg?t=1753864104"
   },
   {
    "id": "dhIFMSH8cd5YWq%2BlCIl3cEzKu%2FknN%2FlfP5MReKSPPAs%3D",
@@ -170,19 +235,6 @@
    "release": "2024-08-30",
    "url": "https://www.cheapshark.com/redirect?dealID=CASPXElwf5Z33LU6UEFb%2BkS6XDGqSirS3m1HKzAXBe4%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1025410/c5ac6e42c3f1f904fa5c2a57097125070e222f86/capsule_231x87.jpg?t=1790876677"
-  },
-  {
-   "id": "jgj957i6m4OoZVj10BJjil9%2FMT77RyhmFfsSzo6ONuM%3D",
-   "title": "Drug Dealer Simulator 2",
-   "store": "Fanatical",
-   "price": 22.24,
-   "regular": 24.99,
-   "savings": 11,
-   "hl": false,
-   "low": null,
-   "release": "2024-06-20",
-   "url": "https://www.cheapshark.com/redirect?dealID=jgj957i6m4OoZVj10BJjil9%2FMT77RyhmFfsSzo6ONuM%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1708850/69aec8914782f554806a73578ccd8c46d4a1c341/capsule_231x87.jpg?t=1796221578"
   },
   {
    "id": "a9%2BM85xj6wZ11rq26b3UTkFPT43t2rqi9yQzv3LCb%2F4%3D",
@@ -456,58 +508,6 @@
    "release": "2010-11-30",
    "url": "https://www.cheapshark.com/redirect?dealID=3XDsag5tJG4RhKkz9k8dTR670qrEsDxEuL7iKMhlZLI%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40380/capsule_231x87.jpg?t=1570019041"
-  },
-  {
-   "id": "EyD%2Fe%2FhHojUovPXXIBOYh1vgZQ1WeGJQxQ0LMdLS574%3D",
-   "title": "Airline Tycoon 2: GOLD",
-   "store": "Fanatical",
-   "price": 18.99,
-   "regular": 19.99,
-   "savings": 5,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=EyD%2Fe%2FhHojUovPXXIBOYh1vgZQ1WeGJQxQ0LMdLS574%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/18524/capsule_231x87.jpg?t=1447449789"
-  },
-  {
-   "id": "JeEHGxdkqz6ereSqAk5VWDPuAn4AnITDCLTiEBnN%2Faw%3D",
-   "title": "RPG Maker MZ - Essentials Set",
-   "store": "Fanatical",
-   "price": 9.49,
-   "regular": 9.99,
-   "savings": 5,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=JeEHGxdkqz6ereSqAk5VWDPuAn4AnITDCLTiEBnN%2Faw%3D",
-   "thumb": "https://cdn.fanatical.com/production/product/400x225/6f9e5e52-c601-400b-ab2b-9abedbcb7dd3.jpeg"
-  },
-  {
-   "id": "NIJ795r6kyHqRkk9V2Vmv2rlm%2BzG89iYJN%2FyFtybKJ4%3D",
-   "title": "Airline Tycoon 2 Falcon Airlines",
-   "store": "Fanatical",
-   "price": 5.69,
-   "regular": 5.99,
-   "savings": 5,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=NIJ795r6kyHqRkk9V2Vmv2rlm%2BzG89iYJN%2FyFtybKJ4%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/airline-tycoon-2-falcon-airlines-dlc/cover-180-f9a85a.jpg"
-  },
-  {
-   "id": "i9MV6MaO1VgkHl6CBchtRNLGU3xbYE67WG9HvAHaYsc%3D",
-   "title": "Airline Tycoon 2 Honey Airlines",
-   "store": "Fanatical",
-   "price": 5.69,
-   "regular": 5.99,
-   "savings": 5,
-   "hl": false,
-   "low": null,
-   "release": "2012-04-19",
-   "url": "https://www.cheapshark.com/redirect?dealID=i9MV6MaO1VgkHl6CBchtRNLGU3xbYE67WG9HvAHaYsc%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/airline-tycoon-2-honey-airlines-dlc/cover-180-ec562d.jpg"
   },
   {
    "id": "RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D",
@@ -1072,19 +1072,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2872600/95dcddf27a1a4c189991bf286567096c6edc4803/capsule_231x87.jpg?t=1796063750"
   },
   {
-   "id": "s4yuZUAEJ3Ikb9O1PccIIETcvMMUapB%2Fe4riAWwa%2B7Y%3D",
-   "title": "Citadels",
-   "store": "Steam",
-   "price": 2.99,
-   "regular": 14.99,
-   "savings": 80,
-   "hl": false,
-   "low": null,
-   "release": "2013-07-25",
-   "url": "https://www.cheapshark.com/redirect?dealID=s4yuZUAEJ3Ikb9O1PccIIETcvMMUapB%2Fe4riAWwa%2B7Y%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/238870/f559a4f95563f3bcc1f72a0b52e9c2ebab5ba1b6/capsule_231x87.jpg?t=1793696759"
-  },
-  {
    "id": "KP4yjLOZmzLIoSopVX566zpL0GTOQeaSJG95YTbmNW8%3D",
    "title": "Citadels",
    "store": "Fanatical",
@@ -1166,9 +1153,9 @@
    "id": "f1f07tR0QiWfP9%2Fg6hvuvVexm8sFIYBMpIzxux41Rio%3D",
    "title": "Parking Tycoon 2: Business Simulator",
    "store": "Steam",
-   "price": 1.22,
+   "price": 12.98,
    "regular": 25.98,
-   "savings": 95,
+   "savings": 50,
    "hl": false,
    "low": null,
    "release": null,
@@ -1202,19 +1189,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5603920/c9c0e5f7ea12c6f9fda9f81e58942810bdc99875/capsule_231x87.jpg?t=1796264558"
   },
   {
-   "id": "HP40Le6itveZkNh6BlFsgsVn5qhY6AzADHEXQ%2FMVjBM%3D",
-   "title": "Legends of Persia",
-   "store": "Steam",
-   "price": 1.99,
-   "regular": 19.99,
-   "savings": 90,
-   "hl": false,
-   "low": null,
-   "release": "2014-06-03",
-   "url": "https://www.cheapshark.com/redirect?dealID=HP40Le6itveZkNh6BlFsgsVn5qhY6AzADHEXQ%2FMVjBM%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301220/capsule_231x87.jpg?t=1781884626"
-  },
-  {
    "id": "%2FaAtc7DBKwQDpW2cX5dTDFqJdV%2BWKFFGuVdloNWotvY%3D",
    "title": "Legends of Persia",
    "store": "Fanatical",
@@ -1228,17 +1202,30 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301220/capsule_231x87.jpg?t=1781884626"
   },
   {
-   "id": "wjsmZEFws2p2K471oBQ2GW7goczxG%2Bxs1J268z9DPLQ%3D",
-   "title": "Prison Tycoon Alcatraz",
+   "id": "dx02oobsqmWd1nBkePdtIr9nSYAfWyHifqWCNa8ahT0%3D",
+   "title": "CornField",
    "store": "Steam",
-   "price": 2.49,
-   "regular": 9.99,
-   "savings": 75,
+   "price": 3.74,
+   "regular": 4.99,
+   "savings": 25,
    "hl": false,
    "low": null,
-   "release": "2010-09-10",
-   "url": "https://www.cheapshark.com/redirect?dealID=wjsmZEFws2p2K471oBQ2GW7goczxG%2Bxs1J268z9DPLQ%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/354820/capsule_231x87.jpg?t=1591335290"
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=dx02oobsqmWd1nBkePdtIr9nSYAfWyHifqWCNa8ahT0%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3127480/84020992857f7d38456c6ef6aef50aec722664f7/capsule_231x87.jpg?t=1795022489"
+  },
+  {
+   "id": "gR5A4J%2BbpiJWRo06eyh0n6ThodevHSoROTTM2uem348%3D",
+   "title": "BloodLight",
+   "store": "Steam",
+   "price": 7.49,
+   "regular": 9.99,
+   "savings": 25,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=gR5A4J%2BbpiJWRo06eyh0n6ThodevHSoROTTM2uem348%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950190/1ce2a7ce2295329e67f96b279b76f1f92f55e8d7/capsule_231x87.jpg?t=1795022598"
   },
   {
    "id": "ME74nENLiuU2wEQYCO6MFaDlYUj7HnJQdBq3cGtSq%2Bw%3D",
@@ -1254,17 +1241,30 @@
    "thumb": "https://sttc.gamersgate.com/images/product/recovery-search-rescue-simulation/cover-180-fc579d.jpg"
   },
   {
-   "id": "27XXjqBRdFSFHk1YS%2FqSEEYs9Qm%2Bbu%2BvyqDi1pifOiA%3D",
-   "title": "Real Estate Simulator 2",
+   "id": "S8GHFpkbroIMs3pfa3zedQfdXWCY80LKtjq8Yu9xPwA%3D",
+   "title": "Beauty Agent",
    "store": "Steam",
-   "price": 1.29,
-   "regular": 12.99,
-   "savings": 90,
+   "price": 0.99,
+   "regular": 1.99,
+   "savings": 50,
    "hl": false,
    "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=27XXjqBRdFSFHk1YS%2FqSEEYs9Qm%2Bbu%2BvyqDi1pifOiA%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3743420/be0c00b7a469544517138c4483ef5076405c4075/capsule_231x87.jpg?t=1777467580"
+   "release": "2021-07-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=S8GHFpkbroIMs3pfa3zedQfdXWCY80LKtjq8Yu9xPwA%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1677730/capsule_231x87.jpg?t=1655955606"
+  },
+  {
+   "id": "cBdql0QnqRJtgXIz9lmvnih9oCvO5YURD2u1r%2BIC87I%3D",
+   "title": "Backroom Beyond",
+   "store": "Steam",
+   "price": 1.19,
+   "regular": 3.99,
+   "savings": 70,
+   "hl": false,
+   "low": null,
+   "release": "2022-07-08",
+   "url": "https://www.cheapshark.com/redirect?dealID=cBdql0QnqRJtgXIz9lmvnih9oCvO5YURD2u1r%2BIC87I%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062820/0ad861067d2acfb170b914e779ac39d088a1f128/capsule_231x87.jpg?t=1746391952"
   },
   {
    "id": "l29yYOn365zrMU%2FyCOG4VC37Y%2BKUx87ovp%2Fn0SgKUmI%3D",
@@ -1280,6 +1280,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837110/capsule_231x87.jpg?t=1587033324"
   },
   {
+   "id": "IYnjQyhzvSwhAgsNTlMnWDIPXcHOvUW8uTxBC3f0oxI%3D",
+   "title": "Relic Keepers",
+   "store": "Steam",
+   "price": 1.59,
+   "regular": 1.99,
+   "savings": 20,
+   "hl": false,
+   "low": null,
+   "release": "2017-09-12",
+   "url": "https://www.cheapshark.com/redirect?dealID=IYnjQyhzvSwhAgsNTlMnWDIPXcHOvUW8uTxBC3f0oxI%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/675660/capsule_231x87.jpg?t=1586887144"
+  },
+  {
    "id": "qz7s5Ah%2BkDtlOPH5KgxazTgRcel9nBcdNj9B1y3QZGk%3D",
    "title": "The Mansion of the Macabre",
    "store": "GOG",
@@ -1291,19 +1304,6 @@
    "release": "2024-10-02",
    "url": "https://www.cheapshark.com/redirect?dealID=qz7s5Ah%2BkDtlOPH5KgxazTgRcel9nBcdNj9B1y3QZGk%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3189010/a1a02eb2d11957331a54c70fccb7427da875fdc5/capsule_231x87.jpg?t=1788432628"
-  },
-  {
-   "id": "5RKAssi25PRBzW7QVs1wHwhiRf0BbPWwFlRgLtrGzAc%3D",
-   "title": "Abermore",
-   "store": "Fanatical",
-   "price": 12.47,
-   "regular": 15.99,
-   "savings": 22,
-   "hl": false,
-   "low": null,
-   "release": "2022-03-29",
-   "url": "https://www.cheapshark.com/redirect?dealID=5RKAssi25PRBzW7QVs1wHwhiRf0BbPWwFlRgLtrGzAc%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569220/capsule_231x87.jpg?t=1748436871"
   }
  ]
 }

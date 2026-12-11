@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-10T21:55:30+00:00",
+ "updated": "2026-12-11T13:29:50+00:00",
  "source": "CheapShark",
  "deals": [
-  {
-   "id": "ASvtm6VWAP1JI77fHCW1n2Os5DwB%2BB4n1KhWcifNz2M%3D",
-   "title": "Hidden Tavern Top-Down 3D",
-   "store": "Steam",
-   "price": 9.99,
-   "regular": 199.99,
-   "savings": 95,
-   "hl": false,
-   "low": null,
-   "release": "2022-02-11",
-   "url": "https://www.cheapshark.com/redirect?dealID=ASvtm6VWAP1JI77fHCW1n2Os5DwB%2BB4n1KhWcifNz2M%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1891230/capsule_231x87.jpg?t=1709425848"
-  },
-  {
-   "id": "IYFIxPCY9v9vA9s0rfADXfAXV1clw6rHNxMyoFrY4Cw%3D",
-   "title": "How Much Items - Vehicles",
-   "store": "Steam",
-   "price": 9.99,
-   "regular": 199.99,
-   "savings": 95,
-   "hl": false,
-   "low": null,
-   "release": "2025-03-12",
-   "url": "https://www.cheapshark.com/redirect?dealID=IYFIxPCY9v9vA9s0rfADXfAXV1clw6rHNxMyoFrY4Cw%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3525880/8520680d63e0a67c4ab6997a7588235712c4fe71/capsule_231x87.jpg?t=1741826676"
-  },
   {
    "id": "%2Fk8PA8v9cduOBy2%2FwMptxvudUVO1YTNgLYjzRD2jva0%3D",
    "title": "ReX",
@@ -37,7 +11,7 @@
    "savings": 95,
    "hl": false,
    "low": null,
-   "release": "1997-12-31",
+   "release": "2023-03-31",
    "url": "https://www.cheapshark.com/redirect?dealID=%2Fk8PA8v9cduOBy2%2FwMptxvudUVO1YTNgLYjzRD2jva0%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/727540/capsule_231x87.jpg?t=1630067466"
   },
@@ -209,6 +183,32 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=jtEEri4EGX55wDHh7GcZbwTQz3A9GdJlOQ01E7c81tc%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/5083c54c-d822-45ef-ab14-1c08cbbd7b19.jpg"
+  },
+  {
+   "id": "Y4AjUatScljc2cIj%2BL3sA91uRcvbxeIgEHz4g0V3AWs%3D",
+   "title": "RPG Maker VX Ace: Sci Fi Battlebacks",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=Y4AjUatScljc2cIj%2BL3sA91uRcvbxeIgEHz4g0V3AWs%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/b36fe52f-2b7a-474e-b072-0a23ed0227ca.jpg"
+  },
+  {
+   "id": "E6ufiV8Nq2ekCs9i9yI%2F2A%2Fsnpu1%2FQhOJsbg8wdAznY%3D",
+   "title": "RPG Maker VX Ace: Royal Tiles Resource Pack DLC",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=E6ufiV8Nq2ekCs9i9yI%2F2A%2Fsnpu1%2FQhOJsbg8wdAznY%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/a82c67f6-752e-4924-aef7-0d56125c3c40.jpg"
   },
   {
    "id": "d%2BjvrArH9mJ3UyeN%2FOyUrra0Civu9kxOWx%2FT%2B%2BAWigo%3D",
@@ -1046,6 +1046,19 @@
  "new": [],
  "popular": [
   {
+   "id": "KOMGDRkJU8dGe94zXMEMgdXv6Q67omWwjJxIwV2WdPo%3D",
+   "title": "SuperPower 3",
+   "store": "Green Man Gaming",
+   "price": 7.5,
+   "regular": 29.99,
+   "savings": 75,
+   "hl": false,
+   "low": null,
+   "release": "2022-10-07",
+   "url": "https://www.cheapshark.com/redirect?dealID=KOMGDRkJU8dGe94zXMEMgdXv6Q67omWwjJxIwV2WdPo%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1563130/capsule_231x87.jpg?t=1725014617"
+  },
+  {
    "id": "I1bbNpy1fN6CbfiYOuWbrztVyuaUSSVIs8zsUkZ9gws%3D",
    "title": "SuperPower 3",
    "store": "Fanatical",
@@ -1124,6 +1137,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252910/capsule_231x87.jpg?t=1641988775"
   },
   {
+   "id": "3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
+   "title": "World Ship Simulator",
+   "store": "Green Man Gaming",
+   "price": 6.0,
+   "regular": 19.99,
+   "savings": 70,
+   "hl": false,
+   "low": null,
+   "release": "2015-11-17",
+   "url": "https://www.cheapshark.com/redirect?dealID=3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
+  },
+  {
    "id": "qxr8HnuXt%2B6Ixr6M1oT%2FzTlfYGYbU2PlFSlizv4kN3w%3D",
    "title": "World Ship Simulator",
    "store": "Fanatical",
@@ -1137,19 +1163,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
   },
   {
-   "id": "NjQobnWdFFSM09UFQw%2FaTgHBB058D%2FZ1qcZOLxD2jFk%3D",
-   "title": "Winter Resort Simulator 3",
-   "store": "Steam",
-   "price": 35.99,
-   "regular": 39.99,
-   "savings": 10,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=NjQobnWdFFSM09UFQw%2FaTgHBB058D%2FZ1qcZOLxD2jFk%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764730/2024b348a60db5fa827458309e397b1f6070ec39/capsule_231x87.jpg?t=1796907604"
-  },
-  {
    "id": "iRQlnKqHPq1MMxQKvTSVm2elex9kcah%2BawPsPgfI9wo%3D",
    "title": "Art of Murder - The Secret Files",
    "store": "Fanatical",
@@ -1161,19 +1174,6 @@
    "release": "2011-02-15",
    "url": "https://www.cheapshark.com/redirect?dealID=iRQlnKqHPq1MMxQKvTSVm2elex9kcah%2BawPsPgfI9wo%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/836860/capsule_231x87.jpg?t=1587033159"
-  },
-  {
-   "id": "%2B3C4gpPXSsEYOlQ%2BPISwRBRdeja0PU4lCG7MTqEFZrI%3D",
-   "title": "Prop Hunt",
-   "store": "Epic",
-   "price": 2.99,
-   "regular": 9.99,
-   "savings": 70,
-   "hl": false,
-   "low": null,
-   "release": "2021-01-22",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2B3C4gpPXSsEYOlQ%2BPISwRBRdeja0PU4lCG7MTqEFZrI%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1509230/capsule_231x87.jpg?t=1667496810"
   },
   {
    "id": "EPpvjPL3F%2FAsaoHsVXc%2FuEIqvYClfJr50%2BwQ%2BJjvr7E%3D",

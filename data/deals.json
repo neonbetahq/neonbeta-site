@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-14T12:14:20+00:00",
+ "updated": "2026-12-15T13:41:17+00:00",
  "source": "CheapShark",
  "deals": [
-  {
-   "id": "%2Fk8PA8v9cduOBy2%2FwMptxvudUVO1YTNgLYjzRD2jva0%3D",
-   "title": "ReX",
-   "store": "Steam",
-   "price": 1.24,
-   "regular": 24.99,
-   "savings": 95,
-   "hl": false,
-   "low": null,
-   "release": "1997-12-31",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2Fk8PA8v9cduOBy2%2FwMptxvudUVO1YTNgLYjzRD2jva0%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/727540/capsule_231x87.jpg?t=1630067466"
-  },
   {
    "id": "%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
    "title": "Magic Trap",
@@ -209,6 +196,19 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=E6ufiV8Nq2ekCs9i9yI%2F2A%2Fsnpu1%2FQhOJsbg8wdAznY%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/a82c67f6-752e-4924-aef7-0d56125c3c40.jpg"
+  },
+  {
+   "id": "WghC8IuUhgJL49G%2BLG8D2w8rjRDQJDX%2BN8cSEtGOIg8%3D",
+   "title": "RPG Maker VX Ace: Sci-Fi Tiles",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=WghC8IuUhgJL49G%2BLG8D2w8rjRDQJDX%2BN8cSEtGOIg8%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/b4503076-d481-495b-baad-9df64610f015.jpg"
   },
   {
    "id": "d%2BjvrArH9mJ3UyeN%2FOyUrra0Civu9kxOWx%2FT%2B%2BAWigo%3D",
@@ -1111,17 +1111,17 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/201510/capsule_231x87.jpg?t=1750135069"
   },
   {
-   "id": "gF7ne%2FniVI%2FSyv4wKABZVMr0oUI9KKc0e4bWx32KBkM%3D",
-   "title": "Colonies of The Remnant",
+   "id": "KRGTIA3SF0v5x49iGqCWZ2Ec2mZbjbCbNRCYGTO1nr4%3D",
+   "title": "Construction Machines 2014",
    "store": "Steam",
-   "price": 10.49,
-   "regular": 13.99,
-   "savings": 25,
+   "price": 0.83,
+   "regular": 6.99,
+   "savings": 88,
    "hl": false,
    "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=gF7ne%2FniVI%2FSyv4wKABZVMr0oUI9KKc0e4bWx32KBkM%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2872600/95dcddf27a1a4c189991bf286567096c6edc4803/capsule_231x87.jpg?t=1796063750"
+   "release": "2014-03-28",
+   "url": "https://www.cheapshark.com/redirect?dealID=KRGTIA3SF0v5x49iGqCWZ2Ec2mZbjbCbNRCYGTO1nr4%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252050/capsule_231x87.jpg?t=1558092198"
   },
   {
    "id": "KP4yjLOZmzLIoSopVX566zpL0GTOQeaSJG95YTbmNW8%3D",
@@ -1228,19 +1228,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/273030/capsule_231x87.jpg?t=1447360077"
   },
   {
-   "id": "4poF3I%2FlHkg5u8l4gppFrzlorynOKutlZp8UfNHZ%2FMU%3D",
-   "title": "I Shall Seek Immortality",
-   "store": "Steam",
-   "price": 3.19,
-   "regular": 3.99,
-   "savings": 20,
-   "hl": false,
-   "low": null,
-   "release": "2026-11-30",
-   "url": "https://www.cheapshark.com/redirect?dealID=4poF3I%2FlHkg5u8l4gppFrzlorynOKutlZp8UfNHZ%2FMU%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5603920/c9c0e5f7ea12c6f9fda9f81e58942810bdc99875/capsule_231x87.jpg?t=1796264558"
-  },
-  {
    "id": "IVdOtxwUCqafCNsQQjvUlz75FvNfXvWXkJs6rEhz5tc%3D",
    "title": "Legends of Persia",
    "store": "Green Man Gaming",
@@ -1267,19 +1254,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301220/capsule_231x87.jpg?t=1781884626"
   },
   {
-   "id": "dx02oobsqmWd1nBkePdtIr9nSYAfWyHifqWCNa8ahT0%3D",
-   "title": "CornField",
-   "store": "Steam",
-   "price": 3.74,
-   "regular": 4.99,
-   "savings": 25,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=dx02oobsqmWd1nBkePdtIr9nSYAfWyHifqWCNa8ahT0%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3127480/84020992857f7d38456c6ef6aef50aec722664f7/capsule_231x87.jpg?t=1795022489"
-  },
-  {
    "id": "JJIVB3%2FG67oIf2fny%2F0xvsqr8Hrcf0vyPLvbiDcPNho%3D",
    "title": "Magic ity Detective: Secret Desire Collectors Edition",
    "store": "Steam",
@@ -1293,17 +1267,43 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2098860/capsule_231x87.jpg?t=1748360688"
   },
   {
-   "id": "gR5A4J%2BbpiJWRo06eyh0n6ThodevHSoROTTM2uem348%3D",
-   "title": "BloodLight",
-   "store": "Steam",
-   "price": 7.49,
-   "regular": 9.99,
-   "savings": 25,
+   "id": "ME74nENLiuU2wEQYCO6MFaDlYUj7HnJQdBq3cGtSq%2Bw%3D",
+   "title": "Recovery Search and Rescue Simulation",
+   "store": "Fanatical",
+   "price": 4.79,
+   "regular": 4.99,
+   "savings": 4,
    "hl": false,
    "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=gR5A4J%2BbpiJWRo06eyh0n6ThodevHSoROTTM2uem348%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2950190/1ce2a7ce2295329e67f96b279b76f1f92f55e8d7/capsule_231x87.jpg?t=1795022598"
+   "release": "2014-01-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=ME74nENLiuU2wEQYCO6MFaDlYUj7HnJQdBq3cGtSq%2Bw%3D",
+   "thumb": "https://sttc.gamersgate.com/images/product/recovery-search-rescue-simulation/cover-180-fc579d.jpg"
+  },
+  {
+   "id": "4jdRy2Bs8NWTTZc3ZtJYR5eIUpNy%2F1fyhXM0LIG9NPA%3D",
+   "title": "House Builder VR",
+   "store": "Steam",
+   "price": 9.7,
+   "regular": 17.98,
+   "savings": 46,
+   "hl": false,
+   "low": null,
+   "release": "2023-03-06",
+   "url": "https://www.cheapshark.com/redirect?dealID=4jdRy2Bs8NWTTZc3ZtJYR5eIUpNy%2F1fyhXM0LIG9NPA%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2052760/capsule_231x87.jpg?t=1795463163"
+  },
+  {
+   "id": "l29yYOn365zrMU%2FyCOG4VC37Y%2BKUx87ovp%2Fn0SgKUmI%3D",
+   "title": "Chronicles of Mystery - Secret of the Lost Kingdom",
+   "store": "Fanatical",
+   "price": 0.77,
+   "regular": 4.99,
+   "savings": 85,
+   "hl": false,
+   "low": null,
+   "release": "2011-06-21",
+   "url": "https://www.cheapshark.com/redirect?dealID=l29yYOn365zrMU%2FyCOG4VC37Y%2BKUx87ovp%2Fn0SgKUmI%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/837110/capsule_231x87.jpg?t=1587033324"
   }
  ]
 }

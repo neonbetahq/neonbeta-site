@@ -1,45 +1,19 @@
 {
- "updated": "2026-12-16T20:45:13+00:00",
+ "updated": "2026-12-17T04:32:10+00:00",
  "source": "CheapShark",
  "deals": [
-  {
-   "id": "%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
-   "title": "Magic Trap",
-   "store": "Steam",
-   "price": 2.49,
-   "regular": 49.99,
-   "savings": 95,
-   "hl": false,
-   "low": null,
-   "release": "2024-05-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2930380/capsule_231x87.jpg?t=1741112730"
-  },
   {
    "id": "9wK0yr%2B9dx5TdebOPUhoao%2BfO3G0uV59kw0Lq2yukT0%3D",
    "title": "The Mythical City",
    "store": "Steam",
-   "price": 0.69,
-   "regular": 9.99,
-   "savings": 93,
+   "price": 8.0,
+   "regular": 99.96,
+   "savings": 92,
    "hl": false,
    "low": null,
    "release": "2023-09-06",
    "url": "https://www.cheapshark.com/redirect?dealID=9wK0yr%2B9dx5TdebOPUhoao%2BfO3G0uV59kw0Lq2yukT0%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2555440/capsule_231x87.jpg?t=1710414767"
-  },
-  {
-   "id": "bxhwlCzFJJGMKA2AvCkc7gzoPgycXsSK12ojRJr59EE%3D",
-   "title": "BobasQuest",
-   "store": "Steam",
-   "price": 0.69,
-   "regular": 9.99,
-   "savings": 93,
-   "hl": false,
-   "low": null,
-   "release": "2024-04-28",
-   "url": "https://www.cheapshark.com/redirect?dealID=bxhwlCzFJJGMKA2AvCkc7gzoPgycXsSK12ojRJr59EE%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2898750/capsule_231x87.jpg?t=1744483352"
   },
   {
    "id": "O28q23hxr68efozXh88YOceSsbyNEO97dqQiarCJ3EM%3D",
@@ -209,6 +183,58 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=WghC8IuUhgJL49G%2BLG8D2w8rjRDQJDX%2BN8cSEtGOIg8%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/b4503076-d481-495b-baad-9df64610f015.jpg"
+  },
+  {
+   "id": "EQschCkKivG5KE5uv6Gd6ZeEnGLAAPjLlp2hHceMiKg%3D",
+   "title": "RPG Maker VX Ace: Tales of the Far East",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=EQschCkKivG5KE5uv6Gd6ZeEnGLAAPjLlp2hHceMiKg%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/4c1b66f5-52c0-4c8e-a985-a3dc0878fd46.jpg"
+  },
+  {
+   "id": "Ol4YsrkGNPMynVXeKtPr%2BNTbhkA46eZtuX7D4DWJoXA%3D",
+   "title": "RPG Maker VX Ace: Winter Wonderland Tiles",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=Ol4YsrkGNPMynVXeKtPr%2BNTbhkA46eZtuX7D4DWJoXA%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/4dad5ddb-ac62-481c-b3c5-a917b4224778.jpg"
+  },
+  {
+   "id": "11nD22cWxCvM6incO1duAdLwniOI74dvYF%2B4XkDIZGE%3D",
+   "title": "RPG Maker VX Ace: Valentines Tile Pack",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=11nD22cWxCvM6incO1duAdLwniOI74dvYF%2B4XkDIZGE%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/2e6fcf60-14ef-40f9-8469-b79d6387f2b2.jpg"
+  },
+  {
+   "id": "yRnQ4FTmt0e0I02fA9GrkoGVeHVA1Y3p%2Bq6pjqhoO6Q%3D",
+   "title": "RPG Maker VX Ace - Underworld Soundscapes",
+   "store": "Fanatical",
+   "price": 2.39,
+   "regular": 9.99,
+   "savings": 76,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=yRnQ4FTmt0e0I02fA9GrkoGVeHVA1Y3p%2Bq6pjqhoO6Q%3D",
+   "thumb": "https://cdn.fanatical.com/production/product/400x225/4bb78c05-c1cc-4a35-9f14-b4c3bd3a9e55.jpeg"
   },
   {
    "id": "d%2BjvrArH9mJ3UyeN%2FOyUrra0Civu9kxOWx%2FT%2B%2BAWigo%3D",
@@ -393,6 +419,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1430760/capsule_231x87.jpg?t=1796596661"
   },
   {
+   "id": "%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
+   "title": "Magic Trap",
+   "store": "Steam",
+   "price": 37.77,
+   "regular": 53.97,
+   "savings": 30,
+   "hl": false,
+   "low": null,
+   "release": "2024-05-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2930380/capsule_231x87.jpg?t=1741112730"
+  },
+  {
    "id": "o6oGMPFwwS8tKIBrvtf93G%2FbYYx1bReyPhzR1gZOBGE%3D",
    "title": "RPG Maker MV - NEONPIXEL - Anime Countryside Set",
    "store": "Fanatical",
@@ -432,32 +471,6 @@
    "thumb": "https://cdn.fanatical.com/production/product/400x225/b81ea010-58a0-41e6-8f6b-4215d678c6b8.jpeg"
   },
   {
-   "id": "B3J2KKxbx6K3GYCG0If552sEY4%2FE%2FjUWSVLO%2FpQJRnM%3D",
-   "title": "XCOM: Ultimate Collection",
-   "store": "Fanatical",
-   "price": 49.12,
-   "regular": 57.12,
-   "savings": 14,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=B3J2KKxbx6K3GYCG0If552sEY4%2FE%2FjUWSVLO%2FpQJRnM%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/xcom-ultimate-collection/cover-180-beba12.jpg"
-  },
-  {
-   "id": "ncDdj6VQYusEhxMByuoAY9m%2FebOzL2aOgbA127lnxTE%3D",
-   "title": "XCOM 2 Collection",
-   "store": "Fanatical",
-   "price": 35.09,
-   "regular": 39.99,
-   "savings": 12,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=ncDdj6VQYusEhxMByuoAY9m%2FebOzL2aOgbA127lnxTE%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/xcom-2-collection/cover-180-904855.jpg"
-  },
-  {
    "id": "CASPXElwf5Z33LU6UEFb%2BkS6XDGqSirS3m1HKzAXBe4%3D",
    "title": "Metamorphosis",
    "store": "Fanatical",
@@ -484,19 +497,6 @@
    "thumb": "https://images.greenmangaming.com/097fe335341f4a65915e5b590a5c42c9/d93e9642771e439eb041bb4ff89823ef.jpg"
   },
   {
-   "id": "VniO%2F97tallZzzMxPnlgfmSRQZOs7rUX%2FYLOY%2F5w6Dw%3D",
-   "title": "XCOM 2",
-   "store": "Fanatical",
-   "price": 18.59,
-   "regular": 19.99,
-   "savings": 7,
-   "hl": false,
-   "low": null,
-   "release": "2016-02-04",
-   "url": "https://www.cheapshark.com/redirect?dealID=VniO%2F97tallZzzMxPnlgfmSRQZOs7rUX%2FYLOY%2F5w6Dw%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268500/capsule_231x87.jpg?t=1772813016"
-  },
-  {
    "id": "3XDsag5tJG4RhKkz9k8dTR670qrEsDxEuL7iKMhlZLI%3D",
    "title": "nail'd",
    "store": "Fanatical",
@@ -510,58 +510,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/40380/capsule_231x87.jpg?t=1570019041"
   },
   {
-   "id": "RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D",
-   "title": "Sid Meiers Civilization VI",
-   "store": "Fanatical",
-   "price": 59.09,
-   "regular": 59.99,
-   "savings": 2,
-   "hl": false,
-   "low": 2.29,
-   "release": "2016-10-20",
-   "url": "https://www.cheapshark.com/redirect?dealID=RLvbhHaMktvde0Lw5FAG8Ir4XFCi1ypH5yW8NSlN1%2FU%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069"
-  },
-  {
-   "id": "usLVN2rl2qvgkYC7g3eBCzyL11aFMCkCK5qLXwA%2Bo48%3D",
-   "title": "Homeworld: Deserts of Kharak",
-   "store": "Fanatical",
-   "price": 49.24,
-   "regular": 49.99,
-   "savings": 2,
-   "hl": false,
-   "low": 3.57,
-   "release": "2016-01-20",
-   "url": "https://www.cheapshark.com/redirect?dealID=usLVN2rl2qvgkYC7g3eBCzyL11aFMCkCK5qLXwA%2Bo48%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281610/capsule_231x87.jpg?t=1781819254"
-  },
-  {
-   "id": "H4oQPLbDB3jq%2BSH%2FimGRORL9KNsyizEi6HkS9KQdl8Q%3D",
-   "title": "Bulletstorm: Full Clip Edition",
-   "store": "Fanatical",
-   "price": 39.39,
-   "regular": 39.99,
-   "savings": 2,
-   "hl": false,
-   "low": 3.39,
-   "release": "2017-04-07",
-   "url": "https://www.cheapshark.com/redirect?dealID=H4oQPLbDB3jq%2BSH%2FimGRORL9KNsyizEi6HkS9KQdl8Q%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501590/capsule_231x87.jpg?t=1782157737"
-  },
-  {
-   "id": "O6yw6NogE3rNV24vLUuXm7KFeRNpMhTUNZobCWAd%2FnQ%3D",
-   "title": "Penn and Teller VR: Frankly Unfair, Unkind, Unnecessary, and Underhanded",
-   "store": "Fanatical",
-   "price": 19.69,
-   "regular": 19.99,
-   "savings": 2,
-   "hl": false,
-   "low": 1.6,
-   "release": "2019-06-27",
-   "url": "https://www.cheapshark.com/redirect?dealID=O6yw6NogE3rNV24vLUuXm7KFeRNpMhTUNZobCWAd%2FnQ%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/677610/capsule_231x87.jpg?t=1573062026"
-  },
-  {
    "id": "uavUlpe4JgaTElMjDlcD8Gzv4TgKV5KTju19u39TQRg%3D",
    "title": "King Arthur II",
    "store": "Fanatical",
@@ -573,19 +521,6 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=uavUlpe4JgaTElMjDlcD8Gzv4TgKV5KTju19u39TQRg%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/8755a35f-40f1-4921-977e-a6ab0befcc49.jpeg"
-  },
-  {
-   "id": "fmddwl8BS76iUN29lenVQwYiU3XHcZlSXf67qgRu0%2FI%3D",
-   "title": "Bulletstorm: Full Clip Edition Duke Nukem Bundle",
-   "store": "Fanatical",
-   "price": 38.98,
-   "regular": 39.58,
-   "savings": 2,
-   "hl": false,
-   "low": 3.3,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=fmddwl8BS76iUN29lenVQwYiU3XHcZlSXf67qgRu0%2FI%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/bulletstorm-full-clip-edition-duke-nukem-bundle/cover-180-6bc4ce.jpg"
   },
   {
    "id": "5GaeTL%2BnEje6UobUWt0LiXCEEeC4bQGXD80vVNYlIsI%3D",
@@ -664,32 +599,6 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=DwqUqshaZ4XWsUb4IHhFuAigIIpX7nbF%2BurU67gLQNg%3D",
    "thumb": "https://sttc.gamersgate.com/images/product/europa-universalis-iv-starter-edition/cover-180-47b02e.jpg"
-  },
-  {
-   "id": "mZzor6UmjzNwSZRKbvIN5Jot9VhK7QXqPtj%2Bv9fLOcg%3D",
-   "title": "Mortal Kombat 1: Definitive Edition Upgrade",
-   "store": "Fanatical",
-   "price": 58.79,
-   "regular": 59.99,
-   "savings": 2,
-   "hl": false,
-   "low": 9.84,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=mZzor6UmjzNwSZRKbvIN5Jot9VhK7QXqPtj%2Bv9fLOcg%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/mortal-kombattm-1-definitive-edition-upgrade/cover-180-da7c1b.jpg"
-  },
-  {
-   "id": "qEDuvbpe0pbPUQN45Vvod5pfUwbCU9WWod5VBS59drU%3D",
-   "title": "LEGO Batman Trilogy",
-   "store": "Fanatical",
-   "price": 48.99,
-   "regular": 49.99,
-   "savings": 2,
-   "hl": false,
-   "low": 3.96,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=qEDuvbpe0pbPUQN45Vvod5pfUwbCU9WWod5VBS59drU%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/53403/capsule_231x87.jpg?t=1775492998"
   },
   {
    "id": "fOPHmC2uOObU30JVLDUwu8OTWksf23tkm5UFhQcnO98%3D",
@@ -881,7 +790,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 0.49,
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=v%2FmiGGY0oHUxpZUc5Qhc9gaKkGt2oxJtBBl9DTjZk5o%3D",
    "thumb": "https://images.greenmangaming.com/df0aa31432ff4cb1b2555db5ebd1ab91/f56afb0e8bd14e2aac42e4ab493f7649.jpg"
@@ -894,7 +803,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 6.99,
    "release": "2018-05-03",
    "url": "https://www.cheapshark.com/redirect?dealID=L97mbM4b54JkMxFBGXBxqD%2B4BtkjCwdQ9PL9Q3T0BSM%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/455980/01eaf3b2ad11a9a313b8f689fa386068faa37f7b/capsule_231x87.jpg?t=1769435272"
@@ -907,7 +816,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 1.99,
    "release": "2011-02-03",
    "url": "https://www.cheapshark.com/redirect?dealID=dvjRFohvMotXehFEOi1Yq53sbL58RLMHnQ2rGhXrLiU%3D",
    "thumb": "https://images.greenmangaming.com/1b925b9937c542f69259f0599f833861/7120a34217db47ea88b3d8d405fceec5.jpg"
@@ -920,7 +829,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 1.99,
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=3zH6OPTsuxNK3EcpdB9%2F4hDTu0XmnwZyvWGWPo707XQ%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/4fcaafd2-a9cd-426d-b0dc-f050f3dd7459.jpg"
@@ -933,7 +842,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 1.79,
    "release": "2016-03-31",
    "url": "https://www.cheapshark.com/redirect?dealID=AMGUdw9JOJlm8XhA4N2Q1IChDpXYGfZSwPA25p5ouTs%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/437000/capsule_231x87.jpg?t=1774234331"
@@ -946,7 +855,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 2.99,
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=wprD21J9klyaMd5goLzKF8o21hjFK%2Bu6nIipjDxhEgI%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/707350/capsule_231x87.jpg?t=1671433131"
@@ -959,7 +868,7 @@
    "regular": 19.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 2.37,
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=D4PMl1iBuUxTMhBF%2FUlQZwLWDhLtho6tTOt3Ww6wwC8%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/245280/capsule_231x87.jpg?t=1580374672"
@@ -1002,6 +911,97 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=4cOaYoSogLMQxJCabT5USN01my2mrWp9AAMDJgRTJjI%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1029890/6d442a0a112da942a1016eb6655ee4710feb78c3/capsule_231x87.jpg?t=1771007594"
+  },
+  {
+   "id": "MdvLz5pgr07m0VtpKgP6CI8fxLwUWjaAKJWNldlcCtk%3D",
+   "title": "Craft The World",
+   "store": "Fanatical",
+   "price": 18.61,
+   "regular": 18.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2014-11-24",
+   "url": "https://www.cheapshark.com/redirect?dealID=MdvLz5pgr07m0VtpKgP6CI8fxLwUWjaAKJWNldlcCtk%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/248390/capsule_231x87.jpg?t=1797128330"
+  },
+  {
+   "id": "S7ZA0yVR177prmNpg8lS0yKXsi%2FW9TTAMZ3x9%2FGkwsw%3D",
+   "title": "Paws: Pitter Patter Edition",
+   "store": "Fanatical",
+   "price": 17.63,
+   "regular": 17.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=S7ZA0yVR177prmNpg8lS0yKXsi%2FW9TTAMZ3x9%2FGkwsw%3D",
+   "thumb": "https://images.gog-statics.com/676a646aacdbbb862d2c15f225ea4390c02a4691c9027572a5d7389f84e84df2_product_tile_117h.webp"
+  },
+  {
+   "id": "B6Ci%2BPOAVHrclzI9Q26%2FXHkC1S07T2OBhmxOC6RV4ws%3D",
+   "title": "Obscuritas",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2016-03-17",
+   "url": "https://www.cheapshark.com/redirect?dealID=B6Ci%2BPOAVHrclzI9Q26%2FXHkC1S07T2OBhmxOC6RV4ws%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/441680/capsule_231x87.jpg?t=1667177107"
+  },
+  {
+   "id": "O5%2BHB%2B2PHBEhPYXHG0NaY5SqM7feHg6qSV4UccfYSr0%3D",
+   "title": "Sanctum 2",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2013-05-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=O5%2BHB%2B2PHBEhPYXHG0NaY5SqM7feHg6qSV4UccfYSr0%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/210770/capsule_231x87.jpg?t=1774270979"
+  },
+  {
+   "id": "K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
+   "title": "Fenix Rage",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2014-09-24",
+   "url": "https://www.cheapshark.com/redirect?dealID=K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294460/capsule_231x87.jpg?t=1666992844"
+  },
+  {
+   "id": "YBwVKUhQoOMfhYNG6vPQPNiyzzZpSxEaKCEiFT0Xi8s%3D",
+   "title": "Shelter 2",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2015-03-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=YBwVKUhQoOMfhYNG6vPQPNiyzzZpSxEaKCEiFT0Xi8s%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275100/capsule_231x87.jpg?t=1762857307"
+  },
+  {
+   "id": "8bvv34egkrndaWrGeCx0Bu%2FqMiQuD7gYjK43wdUexnU%3D",
+   "title": "Lost Horizon 2",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": null,
+   "release": "2015-10-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=8bvv34egkrndaWrGeCx0Bu%2FqMiQuD7gYjK43wdUexnU%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/395560/capsule_231x87.jpg?t=1792652674"
   },
   {
    "id": "MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",

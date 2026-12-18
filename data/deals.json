@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:48:40+00:00",
+ "updated": "2026-12-18T11:56:32+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -894,7 +894,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 1.94,
    "release": "2016-02-03",
    "url": "https://www.cheapshark.com/redirect?dealID=fWGVAdSFCgVLZiPH1n7DDxQfiqSS5fHAoiPvH0D5l%2Bg%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/334210/capsule_231x87.jpg?t=1622741821"
@@ -907,7 +907,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": null,
+   "low": 1.04,
    "release": "2016-08-01",
    "url": "https://www.cheapshark.com/redirect?dealID=51Tem6pI6rIm9zS0wSgggGSxHbsm2rTX8Vag%2BIkeNII%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/407780/capsule_231x87.jpg?t=1573500166"
@@ -1017,30 +1017,30 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433450/capsule_231x87.jpg?t=1671432463"
   },
   {
-   "id": "MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
-   "title": "The Daedalic Comedy Selection",
+   "id": "2WpoiwiZt8GuRJ0pN4D5ZLWJZoFZNejchVqh7WX7BDc%3D",
+   "title": "Pan-Pan",
    "store": "Fanatical",
-   "price": 29.84,
-   "regular": 29.99,
-   "savings": 1,
+   "price": 12.73,
+   "regular": 12.99,
+   "savings": 2,
    "hl": false,
-   "low": 2.4,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
-   "thumb": "https://images.greenmangaming.com/c407300847b14e2695a3186b47449ded/492e5b1ae8da46c8a3d7cec8c5e443e4.jpg"
+   "low": null,
+   "release": "2016-08-25",
+   "url": "https://www.cheapshark.com/redirect?dealID=2WpoiwiZt8GuRJ0pN4D5ZLWJZoFZNejchVqh7WX7BDc%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471920/capsule_231x87.jpg?t=1737703801"
   },
   {
-   "id": "W%2B5JWOBkfRYI7AQncC0zlyGokTuweCOZH0m1XwatHqM%3D",
-   "title": "XCOM 2: War of the Chosen - Tactical Legacy Pack",
+   "id": "w5lpCTQr3JdTf7sb54mQhnh32wgUez648RVXZ5fQWO8%3D",
+   "title": "FortressCraft Evolved!",
    "store": "Fanatical",
-   "price": 7.95,
-   "regular": 7.99,
-   "savings": 1,
+   "price": 12.73,
+   "regular": 12.99,
+   "savings": 2,
    "hl": false,
-   "low": 0.63,
-   "release": "2018-10-09",
-   "url": "https://www.cheapshark.com/redirect?dealID=W%2B5JWOBkfRYI7AQncC0zlyGokTuweCOZH0m1XwatHqM%3D",
-   "thumb": "https://sttc.gamersgate.com/images/product/xcom-2-war-of-the-chosen-tactical-legacy-pack/cover-180-aba2f6.jpg"
+   "low": null,
+   "release": "2015-11-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=w5lpCTQr3JdTf7sb54mQhnh32wgUez648RVXZ5fQWO8%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254200/afdde99ac1f620194de2dfb310d5e0e7845ab482/capsule_231x87.jpg?t=1730217000"
   }
  ],
  "new": [],
@@ -1096,6 +1096,19 @@
    "release": "2022-10-07",
    "url": "https://www.cheapshark.com/redirect?dealID=U3n%2BN7OnRIEtmlPUefxxhsmvjvJ10W2VVCOMblOGRpk%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1563130/capsule_231x87.jpg?t=1725014617"
+  },
+  {
+   "id": "7S6gznf22645p8GysXKX3ZM%2BIoquz9dP4hM4OSSIXBY%3D",
+   "title": "Spacebase DF-9",
+   "store": "Steam",
+   "price": 2.49,
+   "regular": 9.99,
+   "savings": 75,
+   "hl": false,
+   "low": null,
+   "release": "2014-10-27",
+   "url": "https://www.cheapshark.com/redirect?dealID=7S6gznf22645p8GysXKX3ZM%2BIoquz9dP4hM4OSSIXBY%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246090/capsule_231x87.jpg?t=1797448150"
   },
   {
    "id": "NkCzQpun16Bi2I5blC0ylvUj9TmdomjcqQgOy%2Fozg6M%3D",
@@ -1290,19 +1303,6 @@
    "low": null,
    "release": "2015-11-17",
    "url": "https://www.cheapshark.com/redirect?dealID=3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
-  },
-  {
-   "id": "qxr8HnuXt%2B6Ixr6M1oT%2FzTlfYGYbU2PlFSlizv4kN3w%3D",
-   "title": "World Ship Simulator",
-   "store": "Fanatical",
-   "price": 18.59,
-   "regular": 19.99,
-   "savings": 7,
-   "hl": false,
-   "low": null,
-   "release": "2015-11-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=qxr8HnuXt%2B6Ixr6M1oT%2FzTlfYGYbU2PlFSlizv4kN3w%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:46:07+00:00",
+ "updated": "2026-12-18T03:48:40+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -16,6 +16,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1891230/capsule_231x87.jpg?t=1709425848"
   },
   {
+   "id": "IYFIxPCY9v9vA9s0rfADXfAXV1clw6rHNxMyoFrY4Cw%3D",
+   "title": "How Much Items - Vehicles",
+   "store": "Steam",
+   "price": 9.99,
+   "regular": 199.99,
+   "savings": 95,
+   "hl": false,
+   "low": null,
+   "release": "2025-03-12",
+   "url": "https://www.cheapshark.com/redirect?dealID=IYFIxPCY9v9vA9s0rfADXfAXV1clw6rHNxMyoFrY4Cw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3525880/8520680d63e0a67c4ab6997a7588235712c4fe71/capsule_231x87.jpg?t=1741826676"
+  },
+  {
    "id": "9wK0yr%2B9dx5TdebOPUhoao%2BfO3G0uV59kw0Lq2yukT0%3D",
    "title": "The Mythical City",
    "store": "Steam",
@@ -27,6 +40,19 @@
    "release": "2023-09-06",
    "url": "https://www.cheapshark.com/redirect?dealID=9wK0yr%2B9dx5TdebOPUhoao%2BfO3G0uV59kw0Lq2yukT0%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2555440/capsule_231x87.jpg?t=1710414767"
+  },
+  {
+   "id": "bxhwlCzFJJGMKA2AvCkc7gzoPgycXsSK12ojRJr59EE%3D",
+   "title": "BobasQuest",
+   "store": "Steam",
+   "price": 0.69,
+   "regular": 9.99,
+   "savings": 93,
+   "hl": false,
+   "low": null,
+   "release": "2024-04-28",
+   "url": "https://www.cheapshark.com/redirect?dealID=bxhwlCzFJJGMKA2AvCkc7gzoPgycXsSK12ojRJr59EE%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2898750/capsule_231x87.jpg?t=1744483352"
   },
   {
    "id": "O28q23hxr68efozXh88YOceSsbyNEO97dqQiarCJ3EM%3D",
@@ -185,45 +211,6 @@
    "thumb": "https://cdn.fanatical.com/production/product/400x225/a82c67f6-752e-4924-aef7-0d56125c3c40.jpg"
   },
   {
-   "id": "WghC8IuUhgJL49G%2BLG8D2w8rjRDQJDX%2BN8cSEtGOIg8%3D",
-   "title": "RPG Maker VX Ace: Sci-Fi Tiles",
-   "store": "Fanatical",
-   "price": 2.39,
-   "regular": 9.99,
-   "savings": 76,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=WghC8IuUhgJL49G%2BLG8D2w8rjRDQJDX%2BN8cSEtGOIg8%3D",
-   "thumb": "https://cdn.fanatical.com/production/product/400x225/b4503076-d481-495b-baad-9df64610f015.jpg"
-  },
-  {
-   "id": "EQschCkKivG5KE5uv6Gd6ZeEnGLAAPjLlp2hHceMiKg%3D",
-   "title": "RPG Maker VX Ace: Tales of the Far East",
-   "store": "Fanatical",
-   "price": 2.39,
-   "regular": 9.99,
-   "savings": 76,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=EQschCkKivG5KE5uv6Gd6ZeEnGLAAPjLlp2hHceMiKg%3D",
-   "thumb": "https://cdn.fanatical.com/production/product/400x225/4c1b66f5-52c0-4c8e-a985-a3dc0878fd46.jpg"
-  },
-  {
-   "id": "Ol4YsrkGNPMynVXeKtPr%2BNTbhkA46eZtuX7D4DWJoXA%3D",
-   "title": "RPG Maker VX Ace: Winter Wonderland Tiles",
-   "store": "Fanatical",
-   "price": 2.39,
-   "regular": 9.99,
-   "savings": 76,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=Ol4YsrkGNPMynVXeKtPr%2BNTbhkA46eZtuX7D4DWJoXA%3D",
-   "thumb": "https://cdn.fanatical.com/production/product/400x225/4dad5ddb-ac62-481c-b3c5-a917b4224778.jpg"
-  },
-  {
    "id": "d%2BjvrArH9mJ3UyeN%2FOyUrra0Civu9kxOWx%2FT%2B%2BAWigo%3D",
    "title": "RPG Maker MV: Cover Art Characters Pack DLC",
    "store": "Fanatical",
@@ -274,6 +261,19 @@
    "release": "2020-08-20",
    "url": "https://www.cheapshark.com/redirect?dealID=oB9Yv%2Fh3IlaBVJ62nQMR2HWLeLC9rJg7zZlE5oLxVcE%3D",
    "thumb": "https://cdn.fanatical.com/production/product/400x225/aa66ffe3-98a8-42d6-9f37-c77504f5fcd0.jpeg"
+  },
+  {
+   "id": "qc6uPhBRPK0ogMwQhHptsSHKB0hPfnuKtgvRbJZh%2BQA%3D",
+   "title": "Violet",
+   "store": "Steam",
+   "price": 9.19,
+   "regular": 19.99,
+   "savings": 54,
+   "hl": false,
+   "low": null,
+   "release": "2024-05-15",
+   "url": "https://www.cheapshark.com/redirect?dealID=qc6uPhBRPK0ogMwQhHptsSHKB0hPfnuKtgvRbJZh%2BQA%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2584290/40490cd68b92b0ad5b272c3aba1054bdb56b77c1/capsule_231x87.jpg?t=1779721876"
   },
   {
    "id": "tBA3TpAO6qJgOP1Kk8x5MkKquQAfzhzLHOX8dMchbEU%3D",
@@ -406,6 +406,19 @@
    "thumb": "https://cdn.fanatical.com/production/product/400x225/a0fba83c-a1ea-43aa-927b-fff4073c75ff.jpeg"
   },
   {
+   "id": "YEExAd0bR%2FYa%2F%2BHKPOgj55QG7%2BVTnSASSTMQexTgiMU%3D",
+   "title": "Targeted -10 Days",
+   "store": "Steam",
+   "price": 2.99,
+   "regular": 4.99,
+   "savings": 40,
+   "hl": false,
+   "low": null,
+   "release": "2024-08-14",
+   "url": "https://www.cheapshark.com/redirect?dealID=YEExAd0bR%2FYa%2F%2BHKPOgj55QG7%2BVTnSASSTMQexTgiMU%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3075050/capsule_231x87.jpg?t=1782310187"
+  },
+  {
    "id": "TOuBodFzSBpNV1IInxH1P51epeNs3pqDPYc1LYGiFoA%3D",
    "title": "Pixel Game Maker Series ISEKAI QUARTET Adventure Action Game",
    "store": "Steam",
@@ -417,19 +430,6 @@
    "release": "2021-06-23",
    "url": "https://www.cheapshark.com/redirect?dealID=TOuBodFzSBpNV1IInxH1P51epeNs3pqDPYc1LYGiFoA%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1574540/capsule_231x87.jpg?t=1725245032"
-  },
-  {
-   "id": "%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
-   "title": "Magic Trap",
-   "store": "Steam",
-   "price": 37.77,
-   "regular": 53.97,
-   "savings": 30,
-   "hl": false,
-   "low": null,
-   "release": "2024-05-15",
-   "url": "https://www.cheapshark.com/redirect?dealID=%2B7Ai20ktXrsvPk0JAFW2peEIzscXdPbzZhRS5E6iMRY%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2930380/capsule_231x87.jpg?t=1741112730"
   },
   {
    "id": "o6oGMPFwwS8tKIBrvtf93G%2FbYYx1bReyPhzR1gZOBGE%3D",

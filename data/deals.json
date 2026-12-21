@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:49:02+00:00",
+ "updated": "2026-12-21T14:07:56+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -907,7 +907,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 1.04,
+   "low": null,
    "release": "2016-08-01",
    "url": "https://www.cheapshark.com/redirect?dealID=51Tem6pI6rIm9zS0wSgggGSxHbsm2rTX8Vag%2BIkeNII%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/407780/capsule_231x87.jpg?t=1573500166"
@@ -1030,17 +1030,17 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471920/capsule_231x87.jpg?t=1737703801"
   },
   {
-   "id": "w5lpCTQr3JdTf7sb54mQhnh32wgUez648RVXZ5fQWO8%3D",
-   "title": "FortressCraft Evolved!",
+   "id": "MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
+   "title": "The Daedalic Comedy Selection",
    "store": "Fanatical",
-   "price": 12.73,
-   "regular": 12.99,
-   "savings": 2,
+   "price": 29.84,
+   "regular": 29.99,
+   "savings": 1,
    "hl": false,
-   "low": null,
-   "release": "2015-11-09",
-   "url": "https://www.cheapshark.com/redirect?dealID=w5lpCTQr3JdTf7sb54mQhnh32wgUez648RVXZ5fQWO8%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/254200/afdde99ac1f620194de2dfb310d5e0e7845ab482/capsule_231x87.jpg?t=1730217000"
+   "low": 2.4,
+   "release": null,
+   "url": "https://www.cheapshark.com/redirect?dealID=MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
+   "thumb": "https://images.greenmangaming.com/c407300847b14e2695a3186b47449ded/492e5b1ae8da46c8a3d7cec8c5e443e4.jpg"
   }
  ],
  "new": [],

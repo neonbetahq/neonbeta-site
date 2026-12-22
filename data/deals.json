@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:07:56+00:00",
+ "updated": "2026-12-22T00:02:47+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1241,6 +1241,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252910/capsule_231x87.jpg?t=1641988775"
   },
   {
+   "id": "rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
+   "title": "Cyber Team Manager",
+   "store": "Steam",
+   "price": 2.49,
+   "regular": 4.99,
+   "savings": 50,
+   "hl": false,
+   "low": null,
+   "release": "2016-01-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/415080/capsule_231x87.jpg?t=1473784720"
+  },
+  {
    "id": "S7rs3aNIvTh4cGOi4FAdgs37OK733Fh0%2B2Tr4qVG8SE%3D",
    "title": "Art of Murder - The Secret Files",
    "store": "Steam",
@@ -1290,19 +1303,6 @@
    "low": null,
    "release": "2015-11-17",
    "url": "https://www.cheapshark.com/redirect?dealID=%2Bc4t%2B15qJmnMyC6dhj%2FmMbEOIWkdfZFF4ih6S1lCCv0%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
-  },
-  {
-   "id": "3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
-   "title": "World Ship Simulator",
-   "store": "Green Man Gaming",
-   "price": 6.0,
-   "regular": 19.99,
-   "savings": 70,
-   "hl": false,
-   "low": null,
-   "release": "2015-11-17",
-   "url": "https://www.cheapshark.com/redirect?dealID=3osEXBFlwDrELLYjEr3QJzt7EG3wNyWtqjPqLHAyzM8%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/403980/capsule_231x87.jpg?t=1726150481"
   }
  ]

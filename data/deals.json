@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:00:57+00:00",
+ "updated": "2026-12-25T22:27:25+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -1241,19 +1241,6 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252910/capsule_231x87.jpg?t=1641988775"
   },
   {
-   "id": "rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
-   "title": "Cyber Team Manager",
-   "store": "Steam",
-   "price": 2.49,
-   "regular": 4.99,
-   "savings": 50,
-   "hl": false,
-   "low": null,
-   "release": "2016-01-18",
-   "url": "https://www.cheapshark.com/redirect?dealID=rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/415080/capsule_231x87.jpg?t=1473784720"
-  },
-  {
    "id": "S7rs3aNIvTh4cGOi4FAdgs37OK733Fh0%2B2Tr4qVG8SE%3D",
    "title": "Art of Murder - The Secret Files",
    "store": "Steam",
@@ -1278,6 +1265,19 @@
    "release": "2011-02-15",
    "url": "https://www.cheapshark.com/redirect?dealID=iRQlnKqHPq1MMxQKvTSVm2elex9kcah%2BawPsPgfI9wo%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/836860/capsule_231x87.jpg?t=1587033159"
+  },
+  {
+   "id": "rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
+   "title": "Cyber Team Manager",
+   "store": "Steam",
+   "price": 2.49,
+   "regular": 4.99,
+   "savings": 50,
+   "hl": false,
+   "low": null,
+   "release": "2016-01-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=rS%2BMgIWJvZcWeU%2BaSwdXJRZIWgTZcd4XhSrKJvUGFD4%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/415080/capsule_231x87.jpg?t=1473784720"
   },
   {
    "id": "reJDH%2FE9%2BDLZAdzPJMMAY5Dw5j%2B3c%2BsVVndRHureS4M%3D",

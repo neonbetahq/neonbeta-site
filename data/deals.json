@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:28:47+00:00",
+ "updated": "2026-12-25T13:00:57+00:00",
  "source": "CheapShark",
  "deals": [
   {
@@ -481,7 +481,7 @@
    "low": null,
    "release": "2024-08-30",
    "url": "https://www.cheapshark.com/redirect?dealID=CASPXElwf5Z33LU6UEFb%2BkS6XDGqSirS3m1HKzAXBe4%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1025410/c5ac6e42c3f1f904fa5c2a57097125070e222f86/capsule_231x87.jpg?t=1790876677"
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1025410/c5ac6e42c3f1f904fa5c2a57097125070e222f86/capsule_231x87.jpg?t=1798190574"
   },
   {
    "id": "a9%2BM85xj6wZ11rq26b3UTkFPT43t2rqi9yQzv3LCb%2F4%3D",
@@ -770,6 +770,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/707350/capsule_231x87.jpg?t=1671433131"
   },
   {
+   "id": "cNCrfmNaFZWH8WbWnKIbb%2FZGT7usYEG8LpUQm8JAUKE%3D",
+   "title": "Real Farm  Gold Edition",
+   "store": "Fanatical",
+   "price": 19.59,
+   "regular": 19.99,
+   "savings": 2,
+   "hl": false,
+   "low": 1.49,
+   "release": "2021-06-24",
+   "url": "https://www.cheapshark.com/redirect?dealID=cNCrfmNaFZWH8WbWnKIbb%2FZGT7usYEG8LpUQm8JAUKE%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1321220/capsule_231x87.jpg?t=1751544247"
+  },
+  {
    "id": "Zb0NRQ5amdSu6uyEKtX0Rp9C9m6nzM%2Br0xKEdWrymwU%3D",
    "title": "Agent Intercept",
    "store": "Fanatical",
@@ -781,6 +794,19 @@
    "release": "2021-06-16",
    "url": "https://www.cheapshark.com/redirect?dealID=Zb0NRQ5amdSu6uyEKtX0Rp9C9m6nzM%2Br0xKEdWrymwU%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502710/capsule_231x87.jpg?t=1775184848"
+  },
+  {
+   "id": "u%2FidopVbFok%2FLb9WqOKuKGBWOf1266O2C9HE4E8JpSw%3D",
+   "title": "Hourglass",
+   "store": "Fanatical",
+   "price": 19.59,
+   "regular": 19.99,
+   "savings": 2,
+   "hl": false,
+   "low": 1.59,
+   "release": "2021-10-22",
+   "url": "https://www.cheapshark.com/redirect?dealID=u%2FidopVbFok%2FLb9WqOKuKGBWOf1266O2C9HE4E8JpSw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1212410/capsule_231x87.jpg?t=1726819312"
   },
   {
    "id": "4cOaYoSogLMQxJCabT5USN01my2mrWp9AAMDJgRTJjI%3D",
@@ -822,6 +848,19 @@
    "thumb": "https://cdn.fanatical.com/production/product/400x225/4e6d4809-1f92-48c6-839a-affeebba2018.jpg"
   },
   {
+   "id": "QeU7G5z9dGU%2Frjd9RhMvF77UXHjDijYvpWwfUHa%2FGEw%3D",
+   "title": "Adam's Venture: Origins",
+   "store": "Fanatical",
+   "price": 17.63,
+   "regular": 17.99,
+   "savings": 2,
+   "hl": false,
+   "low": 0.99,
+   "release": "2016-04-01",
+   "url": "https://www.cheapshark.com/redirect?dealID=QeU7G5z9dGU%2Frjd9RhMvF77UXHjDijYvpWwfUHa%2FGEw%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400360/capsule_231x87.jpg?t=1751535103"
+  },
+  {
    "id": "B6Ci%2BPOAVHrclzI9Q26%2FXHkC1S07T2OBhmxOC6RV4ws%3D",
    "title": "Obscuritas",
    "store": "Fanatical",
@@ -835,6 +874,19 @@
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/441680/capsule_231x87.jpg?t=1667177107"
   },
   {
+   "id": "KfUJgtNKLlK1YjKIMtwTCOceIXtYOlyG%2FVzzX%2FBul1U%3D",
+   "title": "Enola",
+   "store": "Fanatical",
+   "price": 14.69,
+   "regular": 14.99,
+   "savings": 2,
+   "hl": false,
+   "low": 1.04,
+   "release": "2014-09-18",
+   "url": "https://www.cheapshark.com/redirect?dealID=KfUJgtNKLlK1YjKIMtwTCOceIXtYOlyG%2FVzzX%2FBul1U%3D",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/263520/capsule_231x87.jpg?t=1781884608"
+  },
+  {
    "id": "K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
    "title": "Fenix Rage",
    "store": "Fanatical",
@@ -842,7 +894,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 2.69,
+   "low": null,
    "release": "2014-09-24",
    "url": "https://www.cheapshark.com/redirect?dealID=K8qdwCNGRfX2ajPlPFulcDsj5jpN%2Bg9sXbcw%2FqAftvY%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294460/capsule_231x87.jpg?t=1666992844"
@@ -855,7 +907,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 1.49,
+   "low": null,
    "release": "2015-03-09",
    "url": "https://www.cheapshark.com/redirect?dealID=YBwVKUhQoOMfhYNG6vPQPNiyzzZpSxEaKCEiFT0Xi8s%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/275100/capsule_231x87.jpg?t=1762857307"
@@ -868,7 +920,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 1.99,
+   "low": null,
    "release": "2015-10-01",
    "url": "https://www.cheapshark.com/redirect?dealID=8bvv34egkrndaWrGeCx0Bu%2FqMiQuD7gYjK43wdUexnU%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/395560/capsule_231x87.jpg?t=1792652674"
@@ -881,7 +933,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 1.15,
+   "low": null,
    "release": "2016-06-13",
    "url": "https://www.cheapshark.com/redirect?dealID=241u7XghbcNXP8oiH92M%2BSGKC4tNSPT4aQ27hDYrSS0%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/277700/capsule_231x87.jpg?t=1769974227"
@@ -894,7 +946,7 @@
    "regular": 14.99,
    "savings": 2,
    "hl": false,
-   "low": 1.94,
+   "low": null,
    "release": "2016-02-03",
    "url": "https://www.cheapshark.com/redirect?dealID=fWGVAdSFCgVLZiPH1n7DDxQfiqSS5fHAoiPvH0D5l%2Bg%3D",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/334210/capsule_231x87.jpg?t=1622741821"
@@ -965,71 +1017,6 @@
    "thumb": "https://cdn.fanatical.com/production/product/400x225/698aefa3-6f44-427c-80d2-7438e086c435.jpg"
   },
   {
-   "id": "HrBPiBwzJFRSwnPkbUxWc7bcFSn4Ho5kIJsi%2B5PSnCs%3D",
-   "title": "StillLifeCollection",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=HrBPiBwzJFRSwnPkbUxWc7bcFSn4Ho5kIJsi%2B5PSnCs%3D",
-   "thumb": "https://cdn.fanatical.com/production/product/400x225/fe8ea48a-dd06-4320-ab5d-57d834e276cb.jpg"
-  },
-  {
-   "id": "YrGX51FjhuTiDhp0LDp6oSF%2Fj7j4sC8XMcgBpb%2FPHYw%3D",
-   "title": "Battle Fantasia -Revised Edition-",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": "2015-07-07",
-   "url": "https://www.cheapshark.com/redirect?dealID=YrGX51FjhuTiDhp0LDp6oSF%2Fj7j4sC8XMcgBpb%2FPHYw%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/356910/capsule_231x87.jpg?t=1671432278"
-  },
-  {
-   "id": "IkGsCRxxBx%2FWVfGTXXZ1SQshsMrv%2FwgudVrLIBifSJ4%3D",
-   "title": "Damascus Gear Operation Tokyo HD",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": null,
-   "url": "https://www.cheapshark.com/redirect?dealID=IkGsCRxxBx%2FWVfGTXXZ1SQshsMrv%2FwgudVrLIBifSJ4%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648630/capsule_231x87.jpg?t=1671432922"
-  },
-  {
-   "id": "vCx1msqwHyaCJ8Kij30YY%2FItN9NRNTXS5IeZAJIIyBI%3D",
-   "title": "INFERNO CLIMBER",
-   "store": "Fanatical",
-   "price": 14.69,
-   "regular": 14.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": "2016-09-08",
-   "url": "https://www.cheapshark.com/redirect?dealID=vCx1msqwHyaCJ8Kij30YY%2FItN9NRNTXS5IeZAJIIyBI%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/433450/capsule_231x87.jpg?t=1671432463"
-  },
-  {
-   "id": "2WpoiwiZt8GuRJ0pN4D5ZLWJZoFZNejchVqh7WX7BDc%3D",
-   "title": "Pan-Pan",
-   "store": "Fanatical",
-   "price": 12.73,
-   "regular": 12.99,
-   "savings": 2,
-   "hl": false,
-   "low": null,
-   "release": "2016-08-25",
-   "url": "https://www.cheapshark.com/redirect?dealID=2WpoiwiZt8GuRJ0pN4D5ZLWJZoFZNejchVqh7WX7BDc%3D",
-   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/471920/capsule_231x87.jpg?t=1737703801"
-  },
-  {
    "id": "MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
    "title": "The Daedalic Comedy Selection",
    "store": "Fanatical",
@@ -1041,6 +1028,19 @@
    "release": null,
    "url": "https://www.cheapshark.com/redirect?dealID=MxgrocWPHqgYHYL2SbwRZoL7ZSpMK1HI%2B6XTKTRW7iU%3D",
    "thumb": "https://images.greenmangaming.com/c407300847b14e2695a3186b47449ded/492e5b1ae8da46c8a3d7cec8c5e443e4.jpg"
+  },
+  {
+   "id": "W%2B5JWOBkfRYI7AQncC0zlyGokTuweCOZH0m1XwatHqM%3D",
+   "title": "XCOM 2: War of the Chosen - Tactical Legacy Pack",
+   "store": "Fanatical",
+   "price": 7.95,
+   "regular": 7.99,
+   "savings": 1,
+   "hl": false,
+   "low": 0.63,
+   "release": "2018-10-09",
+   "url": "https://www.cheapshark.com/redirect?dealID=W%2B5JWOBkfRYI7AQncC0zlyGokTuweCOZH0m1XwatHqM%3D",
+   "thumb": "https://sttc.gamersgate.com/images/product/xcom-2-war-of-the-chosen-tactical-legacy-pack/cover-180-aba2f6.jpg"
   }
  ],
  "new": [],
